@@ -160,7 +160,7 @@ const validateForm = () => {
   
   if (!formData.value.email) {
     newErrors.email = '请输入邮箱'
-  } else if (!/+@+\.\S+/.test(formData.value.email)) {
+  } else if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(formData.value.email)) {
     newErrors.email = '邮箱格式不正确'
   }
   
