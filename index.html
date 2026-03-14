@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>调香小程序</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>调香小程序</h1>
+        </header>
+        <main>
+            <section class="selection-section">
+                <h2>选择香料</h2>
+                <div class="fragrance-category">
+                    <h3>头香（前调）</h3>
+                    <div class="fragrance-grid" id="top-notes"></div>
+                </div>
+                <div class="fragrance-category">
+                    <h3>体香（中调）</h3>
+                    <div class="fragrance-grid" id="middle-notes"></div>
+                </div>
+                <div class="fragrance-category">
+                    <h3>基底（后调）</h3>
+                    <div class="fragrance-grid" id="base-notes"></div>
+                </div>
+                <button id="generate-btn">制作香水</button>
+            </section>
+            <section class="result-section" id="result-section" style="display: none;">
+                <h2>你的香水</h2>
+                <div class="result-content">
+                    <div class="perfume-image" id="perfume-image"></div>
+                    <div class="perfume-info">
+                        <h3 id="perfume-name">香水名称</h3>
+                        <div class="perfume-description" id="perfume-description"></div>
+                        <div class="perfume-scene" id="perfume-scene"></div>
+                        <div class="perfume-tags" id="perfume-tags"></div>
+                    </div>
+                </div>
+                <button id="restart-btn">重新调配</button>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
